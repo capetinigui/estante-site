@@ -135,14 +135,10 @@ p { margin: 0.9em 0 0; }
 .abertura h1 { font-size: clamp(3rem, 2.2rem + 3.6vw, 4.6rem); margin-top: 22px; letter-spacing: -0.015em; }
 .abertura .chamada { font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); line-height: 1.4; margin-top: 14px; color: var(--creme); }
 .abertura .texto > p:not(.chamada) { color: rgba(251, 247, 239, 0.86); max-width: 34em; }
-.selo {
-  display: inline-flex; align-items: center; gap: 10px;
-  margin-top: 26px !important;
-  padding: 11px 18px; border-radius: 14px;
-  background: rgba(0, 0, 0, 0.28); border: 1px solid rgba(255, 255, 255, 0.22);
-  color: #fff !important; font-weight: 600;
-}
-.selo svg { width: 22px; height: 22px; flex: none; }
+/* O selo oficial da App Store, o preto, como a Apple prefere, sem mexer
+   no desenho. Em volta, a folga de pelo menos um quarto da altura. */
+.selo-loja { display: inline-block; margin-top: 26px; border-radius: 9px; }
+.selo-loja img { display: block; width: auto; height: 52px; }
 .abertura .aparelho { justify-self: center; margin-bottom: 0; }
 
 @media (min-width: 820px) {
