@@ -65,4 +65,4 @@ imagens/       the icon and the app screenshots (English ones in imagens/en/)
 
 [estante.app@icloud.com](mailto:estante.app@icloud.com)
 
-<p align="center"><sub>Made in Brazil. © 2026.</sub></p>
+<p align="center"><sub>Made by Guilherme in Brazil. © 2026.</sub></p>

@@ -66,4 +66,4 @@ imagens/       o ícone e as fotos do app (as em inglês, em imagens/en/)
 
 [estante.app@icloud.com](mailto:estante.app@icloud.com)
 
-<p align="center"><sub>Feito no Brasil. © 2026.</sub></p>
+<p align="center"><sub>Feito pelo Guilherme, no Brasil. © 2026.</sub></p>
