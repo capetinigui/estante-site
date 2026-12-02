@@ -7,6 +7,7 @@
 A notes app for iPhone, with your notebooks on a bookcase.
 
 [Website](https://capetinigui.github.io/estante-site/en/) ·
+[App Store](https://apps.apple.com/app/id6839376732) ·
 [Help](https://capetinigui.github.io/estante-site/en/help/) ·
 [Privacy](https://capetinigui.github.io/estante-site/en/privacy/) ·
 [Português](README.md)
@@ -18,8 +19,8 @@ A notes app for iPhone, with your notebooks on a bookcase.
 </p>
 
 This repository holds the Estante website: the app's page, the help page
-and the privacy policy, in Portuguese and in English. The app is coming
-soon to the App Store.
+and the privacy policy, in Portuguese and in English. The app is
+available on the [App Store](https://apps.apple.com/app/id6839376732).
 
 ## The app
 

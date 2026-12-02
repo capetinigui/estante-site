@@ -7,6 +7,7 @@
 Um app de anotações para iPhone, com os seus cadernos numa estante.
 
 [Site](https://capetinigui.github.io/estante-site/) ·
+[App Store](https://apps.apple.com/br/app/id6839376732) ·
 [Ajuda](https://capetinigui.github.io/estante-site/ajuda/) ·
 [Privacidade](https://capetinigui.github.io/estante-site/privacidade/) ·
 [English](README.en.md)
@@ -18,8 +19,8 @@ Um app de anotações para iPhone, com os seus cadernos numa estante.
 </p>
 
 Este repositório guarda o site do Estante: a página do app, a ajuda e a
-política de privacidade, em português e em inglês. O app chega em breve
-à App Store.
+política de privacidade, em português e em inglês. O app já está na
+[App Store](https://apps.apple.com/br/app/id6839376732).
 
 ## O app
 
